@@ -8,11 +8,11 @@
 ---
 
 ### 🚀 About Me
-- 🎓 Currently studying **[Your Degree/Field]** at **[Your School/College]**
-- 🌱 Currently learning **[Tech/Language you're learning]**
-- 💬 Ask me about **[Your strong topics]**
-- 📫 Reach me at: **[your.email@example.com]**
-- ⚡ Fun fact: **[something fun about you]**
+- 🎓 Currently studying **B.Tech** at **JSS Academy of Technical Education**
+- 🌱 Currently learning **AI-ML**
+- 💬 Ask me about **DSA/AI-ML**
+- 📫 Reach me at: **4nubh4w@gmail.com**
+- ⚡ Fun fact: **Love to code**
 
 ---
 
@@ -64,11 +64,11 @@ Short description of what it does, tech stack used, and why it's cool.
 ### 🌐 Connect with Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/yourprofile" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/anubhaw-gupta123" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://twitter.com/yourhandle" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:4nubh4w@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
-<p align="center">⭐️ From <a href="https://github.com/yourusername">yourusername</a> — thanks for stopping by!</p>
+<p align="center">⭐️ From <a href="https://github.com/Anubhaw1234">Anubhaw1234</a> — thanks for stopping by!</p>
