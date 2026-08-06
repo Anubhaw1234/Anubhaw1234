@@ -31,9 +31,19 @@
 
 ### 📌 Featured Projects
 
-#### 🔹 [Project Name 1](https://github.com/yourusername/project1)
-Short description of what it does, tech stack used, and why it's cool.
-`Tech: React, Node.js, MongoDB`
+## 🤖 Gemini Clone
+
+A conversational AI chat application inspired by Google Gemini, built to replicate its core chat interface and functionality.
+
+**Features:**
+- Real-time chat interface with AI-powered responses
+- Integration with the Gemini API for natural language processing
+- Clean, responsive UI
+- Message history and context-aware conversations
+
+**Tech Stack:** React, JavaScript, Gemini API, CSS
+
+---`
 
 #### 🔹 [Project Name 2](https://github.com/yourusername/project2)
 Short description of what it does, tech stack used, and why it's cool.
